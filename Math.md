@@ -21,3 +21,5 @@
 #### Lemma 8.3.3
 - If $A$ is a set, $R$ is an equivalence relation on $A$, and $a$ and $b$ are elements of $A$, then
   either [a] $\cap$ [b] = $\emptyset$  or [a] = [b]
+
+test

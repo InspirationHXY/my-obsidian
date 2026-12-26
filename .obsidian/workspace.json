@@ -182,13 +182,23 @@
               "icon": "smm-icon",
               "title": "Simple mind map brainstorming"
             }
+          },
+          {
+            "id": "c6af4b9ceb2820ff",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,10 +213,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e8633a84839d0486",
+  "active": "13ea0eb54491a686",
   "lastOpenFiles": [
-    "Welcome.md",
     "Math.md",
+    "Welcome.md",
     "Untitled",
     "MindMap 2026-12-25 20.58.11.smm.md"
   ]

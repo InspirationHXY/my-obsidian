@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "96ccd64e1c53f162",
@@ -215,6 +216,7 @@
   },
   "active": "13ea0eb54491a686",
   "lastOpenFiles": [
+    "create a link.md",
     "Math.md",
     "Welcome.md",
     "Untitled",

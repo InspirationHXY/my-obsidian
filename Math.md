@@ -1,4 +1,27 @@
-# Chapter 8
+# Chapter 1 SPEAKING MATHMATICALLY
+## 1.1 Variables
+- look variable as a placeholder
+### Some Important Kinds of Mathematical Statements
+- A **universal statement** says that a certain property is true for all elements in a set.
+(For example: All positive numbers are greater than zero.)
+- A **conditional statement** says that if one thing is true then some other thing also
+has to be true.
+- Given a property that may or may not be true, an **existential statement** says that
+there is at least one thing for which the property is true.
+### Universal Conditional Statements
+- A **universal conditional statement** is a statement that is both universal and conditional.
+- universal conditional statements can berewritten in ways that make them appear to be purely universal or purely conditional.
+- eg:For every animal a, if a is a dog, then a is a mammal.
+### Universal Existential Statements
+- A **universal existential statement** is a statement that is universal because its first part says that a certain property is true for all objects of a given type, and it is existential because its second part asserts the existence of something.
+- eg:Every real number has an additive inverse.
+### Existential Universal Statements
+- An **existential universal statement** is a statement that is existential because its first part
+asserts that a certain object exists and is universal because its second part says that the
+object satisfies a certain property for all things of a certain kind.
+- eg:There is a positive integer that is less than or equal to every positive integer.
+
+# Chapter 8 Properties of Relations
 
 ## 8.3 Equivalence Relations
 ### The Relation Induced by Partition
@@ -39,4 +62,3 @@
 - Let A be the set of all ordered pairs of integers for which the second element of the pair is nonzero. Symbolically: A = $\mathbb{Z} \times \{\mathbb{Z} - \{0\}\}$.<br> Define a relation $R$ on $A$ as follows: For all pairs($a$, $b$) and ($c$, $d$) in $A$,<br> $(a,b) \mathrel{R} (c,d)) \iff ad = bc$
 - The fact is that $R$ is an equivalence relation.
 - The condition for two rational numbers are equal is same as the condition for two ordered pairs to be related.
-test

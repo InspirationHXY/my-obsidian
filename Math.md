@@ -39,3 +39,4 @@
 - Let A be the set of all ordered pairs of integers for which the second element of the pair is nonzero. Symbolically: A = $\mathbb{Z} \times \{\mathbb{Z} - \{0\}\}$.<br> Define a relation $R$ on $A$ as follows: For all pairs($a$, $b$) and ($c$, $d$) in $A$,<br> $(a,b) \mathrel{R} (c,d)) \iff ad = bc$
 - The fact is that $R$ is an equivalence relation.
 - The condition for two rational numbers are equal is same as the condition for two ordered pairs to be related.
+test

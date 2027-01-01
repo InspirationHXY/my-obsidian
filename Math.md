@@ -19,8 +19,30 @@ there is at least one thing for which the property is true.
 - An **existential universal statement** is a statement that is existential because its first part
 asserts that a certain object exists and is universal because its second part says that the
 object satisfies a certain property for all things of a certain kind.
-- eg:There is a positive integer that is less than or equal to every positive integer.
+- eg: There is a positive integer that is less than or equal to every positive integer.
 
+## 1.2 The Language of Sets
+### Set-Roster Notation
+- If S is a set, the notation $x$ $\in S$ means that $x$ is an element of $S$. The notation $x \notin S$
+means that $x$ is not an element of $S$. A set may be specified using the **set-roster
+notation** by writing all of its elements between braces. For example, **{1, 2, 3}** denotes
+the set whose elements are 1, 2, and 3. A variation of the notation is sometimes used
+to describe a very large set, as when we write **{1, 2, 3,... , 100}** to refer to the set of
+all integers from 1 to 100. A similar notation can also describe an infinite set, as when
+we write **{1, 2, 3, ...}** to refer to the set of all positive integers. (The symbol ... is
+called an ellipsis and is read “and so forth.”)
+### Set-Builder Notation
+- Let $S$ denote a set and let $P(x)$ be a property that elements of $S$ may or may not satisfy.
+We may define a new set to be **the set of all elements $x$ in $S$ such that $P(x)$ is true**.
+We denote this set as follows: {$x \in S | P(x)$}
+### Subsets
+#### Definition
+- If $A$ and $B$ are sets, then $A$ is called a $subset$ of $B$, written $A \subseteq B$, if, and only if, every element of $A$ is also an element of $B$.
+  Symbolically:
+  $A \subseteq B$ means that for every element $x$,if $x \in A$ then $x \in B$.
+  The phrases $A$ is *contained in* $B$ and $B$ *contains* $A$ are alternative ways of saying that
+  $A$ is a subset of $B$.
+- $A \not\subset B$ means that there is at least one element $x$ such that $x \in A \ and\  x \notin B$.
 # Chapter 8 Properties of Relations
 
 ## 8.3 Equivalence Relations
